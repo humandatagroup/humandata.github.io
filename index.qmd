@@ -1,0 +1,64 @@
+---
+title: ""
+---
+
+## Metodología y datos para investigación aplicada
+
+![](images/CIIPME.png){width=120px style="float:right; margin-left:1.5rem; margin-bottom:1rem;"}
+
+Somos un grupo de investigadoras e investigadores del 
+[CIIPME-CONICET](https://www.conicet.gov.ar/new_scp/detalle.php?keywords=&id=05517&inst=yes&info_general=yes) con experiencia en el diseño metodológico y el análisis de datos en 
+ciencias del comportamiento, ciencias de la salud y educación.
+
+Asesoramos equipos de investigación, instituciones y organizaciones que 
+necesitan rigor metodológico en sus estudios: desde el diseño del 
+instrumento, la recolección y análisis de datos, hasta la interpretación de los resultados.
+
+Nuestros servicios se enmarcan en el sistema de **Servicios Tecnológicos 
+de Alto Nivel (STAN)** del CONICET, lo que garantiza respaldo institucional, 
+transparencia en la contratación y facturación a través del CIIPME-CONICET.
+
+---
+
+## Nuestras áreas de aplicación
+
+### Educación
+
+Contamos con experiencia acumulada en el asesoramiento metodológico y el análisis de datos en contextos educativos formales, desde el nivel inicial hasta el universitario. Hemos colaborado en la evaluación del impacto de programas de intervención, mediante modelos estadísticos avanzados que permiten estimar efectos controlando la variabilidad individual y los datos faltantes. También hemos desarrollado estudios comparativos del desempeño cognitivo y lingüístico en niños, y conducido investigaciones longitudinales sobre trayectorias de habilidades vinculadas al desarrollo del lenguaje en edad escolar. Nuestro trabajo incluye asimismo el diseño y la validación de instrumentos de evaluación en el ámbito educativo, como evaluación para sistemas de acreditación.
+
+
+### Salud
+
+Brindamos asesoramiento en el diseño metodológico y el análisis de datos para investigaciones en el área de la salud mental, la neuropsicología y la psicología clínica. Hemos colaborado en estudios sobre procesos cognitivos en adultos y poblaciones clínicas, incluyendo la adaptación y validación de instrumentos de evaluación neuropsicológica para uso en contextos de salud pública y privada. También contamos con experiencia en el análisis de datos en estudios sobre parentalidad y en la evaluación psicométrica de escalas utilizadas en el ámbito clínico y de la salud.
+
+### Ciencias del comportamiento
+
+Asesoramos proyectos que requieren rigor metodológico en el estudio de procesos psicológicos básicos y aplicados. Nuestro trabajo abarca desde el análisis factorial confirmatorio y la validación de constructos hasta el modelado de ecuaciones estructurales (SEM), los modelos mixtos y el análisis multivariado. Hemos participado en estudios sobre atención, memoria, procesos emocionales y comportamiento social, colaborando con equipos de investigación de universidades públicas y privadas, organismos de salud y fundaciones. Esta experiencia nos permite acompañar proyectos en distintas etapas: desde la definición del diseño y la selección de instrumentos hasta la interpretación y comunicación de los resultados.
+
+
+---
+
+## ¿En qué podemos ayudarte?
+
+**Asesoramiento en metodología y análisis de datos** · ST3301
+
+Orientación en el diseño de investigaciones, selección de técnicas 
+estadísticas, análisis de datos cuantitativos y cualitativos, e 
+interpretación de resultados. Dirigido a investigadores/as, equipos 
+académicos, organismos públicos y organizaciones del sector privado.
+
+**Consultoría para la adaptación de instrumentos psicométricos** · ST3868
+
+Acompañamiento en el proceso de diseño, adaptación y validación de escalas, 
+cuestionarios y pruebas psicológicas para su uso en población local. 
+Incluye análisis de estructura factorial, confiabilidad y evidencias 
+de validez.
+
+---
+
+::: {.callout-note}
+Los STAN son servicios estandarizados brindados desde institutos del 
+CONICET. No requieren contrato previo y la facturación se gestiona 
+de forma institucional a través del CIIPME-CONICET.
+[Más información sobre los STAN](https://vinculacion.conicet.gov.ar/normativa/)
+:::

@@ -1,0 +1,55 @@
+---
+title: ""
+---
+
+## Contacto
+
+<form
+  action="https://formspree.io/f/xvzllqvy"
+  method="POST"
+>
+  <p>
+    <label>
+      Nombre<br>
+      <input
+        type="text"
+        name="nombre"
+        required
+        style="width: 400px; padding: 8px;"
+      >
+    </label>
+  </p>
+
+  <p>
+    <label>
+      Correo electrónico<br>
+      <input
+        type="email"
+        name="email"
+        required
+        style="width: 400px; padding: 8px;"
+      >
+    </label>
+  </p>
+
+  <p>
+    <label>
+      Consulta<br>
+      <textarea
+        name="consulta"
+        rows="6"
+        required
+        style="width: 400px; padding: 8px;"
+      ></textarea>
+    </label>
+  </p>
+
+  <p>
+    <button
+      type="submit"
+      style="padding: 10px 20px;"
+    >
+      Enviar
+    </button>
+  </p>
+</form>

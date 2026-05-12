@@ -1,0 +1,110 @@
+---
+title: "Equipo"
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+
+![](images/equipo/juan.jpeg){.card-img-top style="object-fit: cover; height: 220px;"}
+
+::: {.card-body}
+
+### Juan Pablo Barreyro
+
+**Investigador independiente CONICET · Doctor en Psicología**
+
+
+
+::: {style="margin: 0.8rem 0;"}
+
+[![](https://img.shields.io/badge/LinkedIn-0C447C?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-pablo-barreyro-b5ba613b7/)
+[![](https://img.shields.io/badge/Scholar-0C447C?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Dt5xWXcAAAAJ)
+[![](https://img.shields.io/badge/ORCID-0C447C?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-1606-1049)
+
+:::
+
+<details>
+<summary style="cursor:pointer; color:#185FA5; font-weight:500;">Ver más</summary>
+
+Doctor en Psicología (UBA) e investigador independiente del CONICET. Su trabajo académico se centra en el estudio de los procesos vinculados al procesamiento y comprensión de textos, desde la infancia hasta la adultez. Brinda asesoramiento metodológico y estadístico para la generación de informes técnicos para empresas, fundaciones, y organismos del sector público. Participa en múltiples proyectos y publicaciones internacionales. Cuenta con amplia experiencia en modelos estadísticos avanzados: análisis multivariado, modelos de efectos mixtos y psicometría. Es profesor titutal en la Facultad de Psicología de la Universidad de Palermo, y docente de grado y posgrado en UBA y FLACSO. 
+
+
+</details>
+
+:::
+:::
+:::
+
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+
+![](images/equipo/jesi.jpg){.card-img-top style="object-fit: cover; height: 220px;"}
+
+::: {.card-body}
+
+### Jesica Formoso
+
+**Investigadora adjunta CONICET · Doctora en Ciencias Éticas, Humanísticas y Sociales Médicas**
+
+
+
+::: {style="margin: 0.8rem 0;"}
+
+[![](https://img.shields.io/badge/LinkedIn-0C447C?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesica-formoso-16ab4649/)
+[![](https://img.shields.io/badge/Scholar-0C447C?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?view_op=search_authors&mauthors=jesica+formoso&hl=en&oi=ao)
+[![](https://img.shields.io/badge/ORCID-0C447C?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-3062-4036)
+
+:::
+
+<details>
+<summary style="cursor:pointer; color:#185FA5; font-weight:500;">Ver más</summary>
+
+Doctora en Ciencias Éticas, Humanísticas y Sociales Médicas (UBA) e investigadora adjunta CONICET. Su trabajo se centra en el diseño y validación de instrumentos psicométricos, el análisis de datos aplicado a proyectos de salud y educación, y la evaluación de impacto de programas e iniciativas. Brinda asesoramiento metodológico y estadístico para organismos públicos, instituciones académicas y organizaciones del sector social. Cuenta con amplia experiencia en métodos estadísticos avanzados así como en programación aplicada a la investigación. Se desempeña además como docente de grado y posgrado en formación metodológica y análisis de datos.
+
+</details>
+
+:::
+:::
+:::
+
+
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+
+![](images/equipo/ale.jpeg){.card-img-top style="object-fit: cover; height: 220px;"}
+
+::: {.card-body}
+
+### Alejandra Calero
+
+**Investigadora adjunta CONICET · Doctora en Psicología**
+
+
+
+::: {style="margin: 0.8rem 0;"}
+
+[![](https://img.shields.io/badge/LinkedIn-0C447C?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandra-daniela-calero-b71592185/)
+[![](https://img.shields.io/badge/Scholar-0C447C?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=nGMtT38AAAAJ)
+[![](https://img.shields.io/badge/ORCID-0C447C?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-7197-1320)
+
+:::
+
+<details>
+<summary style="cursor:pointer; color:#185FA5; font-weight:500;">Ver más</summary>
+
+Doctora en Psicología (UNLP) e investigadora adjunta del CONICET, especializada en psicología cognitiva del desarrollo, con foco en procesos emocionales, vocabulario emocional, memoria de trabajo y conductas adolescentes. Su trabajo integra investigación empírica, psicometría y modelos estadísticos avanzados, participando en proyectos y publicaciones nacionales e internacionales. Brinda asesoramiento metodológico y estadístico y cuenta con amplia experiencia docente de grado y posgrado en UBA, FLACSO, Universidad Austral, UCES y UAI, donde actualmente dirige la Diplomatura en Inteligencia Artificial con Enfoque Humano.
+
+</details>
+
+:::
+:::
+:::
+
+
+
+:::
+

@@ -1,0 +1,78 @@
+---
+title: "Servicios"
+---
+
+Ofrecemos asesoramiento especializado en metodología de la investigación 
+y análisis de datos para equipos académicos, organismos públicos, empresas 
+y organizaciones del tercer sector. Nuestros servicios se gestionan a través 
+del sistema de Servicios Tecnológicos de Alto Nivel (STAN) del CONICET.
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+::: {.card-body}
+
+#### Asesoramiento en metodología y análisis de datos
+`ST3301`
+
+Acompañamos equipos de investigación y organizaciones en todas las etapas 
+del proceso metodológico, desde la formulación del diseño hasta la 
+comunicación de los resultados.
+
+**Incluye:**
+
+- Diseño de investigación cuantitativo, cualitativo o mixto
+- Selección y justificación de técnicas estadísticas
+- Análisis de datos cuantitativos y cualitativos
+- Interpretación de resultados
+- Redacción de informes técnicos
+- Capacitaciones para equipos
+
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100}
+::: {.card-body}
+
+#### Consultoría para la adaptación de instrumentos psicométricos
+`ST3868`
+
+Asesoramos en el proceso de adaptación y validación de escalas, 
+cuestionarios y pruebas psicológicas para su uso en población local, 
+siguiendo los estándares internacionales de la disciplina.
+
+**Incluye:**
+
+- Traducción y retrotraducción de instrumentos
+- Adaptación cultural de escalas y cuestionarios
+- Análisis factorial exploratorio y confirmatorio
+- Estimación de confiabilidad (alpha de Cronbach, omega de McDonald)
+- Análisis de evidencias de validez
+
+:::
+:::
+:::
+
+:::
+
+---
+
+::: {.callout-note}
+## ¿Cómo funciona la contratación?
+
+Nuestros servicios se enmarcan en el sistema **STAN del CONICET**, lo que 
+significa que:
+
+- No se requiere contrato previo ni términos de referencia
+- La facturación es institucional, a través del **CIIPME-CONICET**
+- El servicio puede ser contratado por cualquier organización pública 
+  o privada, dentro o fuera del sistema científico
+
+Para solicitar un presupuesto o hacer una consulta, escribinos a través 
+de la sección [Contacto](contacto.qmd).
+:::
